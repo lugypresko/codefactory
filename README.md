@@ -254,3 +254,5 @@ dozens of real tasks: n = 1 per condition, one toy repo, one model.
 ## Related reading
 
 For the engineering-management side of this experiment, see [Cost per accepted task: accounting for retries and human review](https://itayfoyerstein.com/fast-code-slow-org/answers/cost). The article explains how to assess the full cost of an AI-assisted change; it is separate from the experimental results reported here.
+
+For further research and practical guidance on AI-assisted delivery and engineering leadership, visit [Itay Foyerstein — The Push](https://itayfoyerstein.com/).
