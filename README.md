@@ -250,3 +250,7 @@ dozens of real tasks: n = 1 per condition, one toy repo, one model.
   are pinned, the resulting image ID is recorded per host in `work/environment.json`.
 - Cost is computed by litellm's price table (litellm 1.109.1); it is an estimate, not the provider's invoice. mini-swe-agent checks the
   limit before each LLM call, so a run can overshoot the cap by at most one call (seen: $0.00246 vs a $0.002 cap).
+
+## Related reading
+
+For the engineering-management side of this experiment, see [Cost per accepted task: accounting for retries and human review](https://itayfoyerstein.com/fast-code-slow-org/answers/cost). The article explains how to assess the full cost of an AI-assisted change; it is separate from the experimental results reported here.
